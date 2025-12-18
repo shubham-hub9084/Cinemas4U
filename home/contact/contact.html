@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Cinemas4U</title>
+  <link rel="stylesheet" href="../../css/global.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo"><a href="../page01.html">CINEMAS4U</a></div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="../page01.html">Home</a></li>
+        <li><a href="../../movies/page02.html">Movies</a></li>
+        <li><a href="../../tv-shows/TV Shows.html">TV Shows</a></li>
+        <li><a href="../../hindi-dubbed/HDM.html">Hindi Dubbed</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="../feedback/Feedbackform.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="form-container">
+    <h1>Contact Us</h1>
+    <form action="/submit_form" method="post">
+      <div class="form-group">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" name="firstname" placeholder="Your first name.." required>
+      </div>
+
+      <div class="form-group">
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" name="lastname" placeholder="Your last name.." required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Your email address.." required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Write something.." style="height:150px" required></textarea>
+      </div>
+
+      <div class="form-group">
+        <input type="submit" value="Submit">
+      </div>
+    </form>
+  </div>
+
+  <footer>
+    <p>&copy; 2023 Cinemas4U. All rights reserved.</p>
+  </footer>
+</body>
+
+</html>
