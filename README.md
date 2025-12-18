@@ -2,6 +2,8 @@
 
 ![Cinemas4U Banner](landing/images/header-image.png)
 
+#Project live Link 🔗 : https://cinemas4u.netlify.app/
+
 ## 🎬 Project Description
 
 **Cinemas4U** is a modern, responsive front-end web application designed to provide an immersive entertainment experience. Inspired by leading streaming platforms, it features a sleek dark-themed UI, smooth transitions, and a comprehensive library layout for Movies, TV Shows, and Hindi Dubbed content.
